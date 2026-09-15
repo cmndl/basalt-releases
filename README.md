@@ -1,6 +1,6 @@
 # Basalt
 
-Official **desktop downloads** for [Basalt](https://c-meindl.com/basalt/).
+Official **desktop downloads** for [Basalt](https://basalt.c-meindl.com/).
 
 This repository hosts GitHub Releases (AppImage, Flatpak, Windows). The application source is proprietary and is not published here.
 
